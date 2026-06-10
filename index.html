@@ -36,16 +36,21 @@
     /* ── 每一頁 ── */
     section.page {
       scroll-snap-align: start;
-      min-height: 100vh;
+      height: 100vh;
+      overflow-y: auto;
+      overflow-x: hidden;
       padding: 52px 80px 80px;
       display: flex;
       flex-direction: column;
       justify-content: center;
       background: #fff;
       border-bottom: 1px solid #dde6f0;
+      box-sizing: border-box;
     }
     section.page:nth-child(odd) { background: #fff; }
     section.page:nth-child(even) { background: #f9fbff; }
+    section.page::-webkit-scrollbar { width: 4px; }
+    section.page::-webkit-scrollbar-thumb { background: rgba(13,43,85,0.2); border-radius: 2px; }
 
     /* ── 標題 ── */
     h1 { font-size: 2em; color: #fff; line-height: 1.3; }
@@ -679,7 +684,7 @@
           <div class="org-children" style="gap:1.2em; margin-top:0;">
             <div class="org-child-col">
               <div class="org-child-line" style="height:28px;"></div>
-              <div class="org-child highlight" style="font-size:.8em; padding:.5em 1.1em;">長照</div>
+              <div class="org-child" style="font-size:.8em; padding:.5em 1.1em;">長照</div>
             </div>
             <div class="org-child-col">
               <div class="org-child-line" style="height:28px;"></div>
@@ -699,16 +704,16 @@
             </div>
             <div class="org-child-col">
               <div class="org-child-line" style="height:28px;"></div>
-              <div class="org-child highlight" style="font-size:.8em; padding:.5em 1.1em;">健康管理</div>
+              <div class="org-child" style="font-size:.8em; padding:.5em 1.1em;">健康管理</div>
             </div>
             <div class="org-child-col">
               <div class="org-child-line" style="height:28px;"></div>
-              <div class="org-child highlight" style="font-size:.8em; padding:.5em 1.1em;">保健食品</div>
+              <div class="org-child" style="font-size:.8em; padding:.5em 1.1em;">保健食品</div>
             </div>
           </div>
         </div>
       </div>
-      <div class="note-bar" style="margin-top:1.5em; width:100%;">綠色標示為健康照護核心事業，具最高 IPO 整合潛力；建設、畜牧等建議暫留上市體系之外。</div>
+      <div class="note-bar" style="margin-top:1.5em; width:100%;">目前集團相關產業</div>
     </div>
   </section>
 
@@ -735,9 +740,9 @@
           <div class="org-children-wrap">
             <div class="org-hline" style="width:70%;"></div>
             <div class="org-children" style="gap:.6em;">
-              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">長照</div></div>
-              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">健康管理</div></div>
-              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">保健食品</div></div>
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child" style="font-size:.65em;">長照</div></div>
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child" style="font-size:.65em;">健康管理</div></div>
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child" style="font-size:.65em;">保健食品</div></div>
             </div>
           </div>
         </div>
