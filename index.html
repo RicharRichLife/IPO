@@ -188,6 +188,47 @@
       border-radius: 6px; padding: .5em .9em; font-size: .65em; color: var(--muted); margin-top: .8em;
     }
 
+    /* ── 案例照片 ── */
+    .case-photo { width: 100%; max-height: 220px; object-fit: cover; border-radius: 10px; margin-bottom: .8em; }
+    .case-photo-sm { width: 100%; max-height: 180px; object-fit: cover; border-radius: 8px; margin-bottom: .6em; }
+
+    /* ── 集團架構圖 ── */
+    .org-tree { display: flex; flex-direction: column; align-items: center; gap: 0; }
+    .org-root {
+      background: var(--navy); color: #fff; font-weight: 800; font-size: .85em;
+      padding: .5em 2em; border-radius: 8px; position: relative; margin-bottom: 0;
+    }
+    .org-connector { width: 2px; height: 28px; background: var(--sky); }
+    .org-children-wrap { display: flex; flex-direction: column; align-items: center; width: 100%; }
+    .org-hline { height: 2px; background: var(--sky); width: 85%; margin-bottom: 0; }
+    .org-children { display: flex; justify-content: center; gap: 1em; width: 100%; }
+    .org-child-col { display: flex; flex-direction: column; align-items: center; }
+    .org-child-line { width: 2px; height: 20px; background: var(--sky); }
+    .org-child {
+      background: var(--light); border: 2px solid var(--sky); color: var(--navy);
+      font-weight: 700; font-size: .72em; padding: .45em .9em; border-radius: 8px;
+      text-align: center; white-space: nowrap;
+    }
+    .org-child.highlight { background: #edfaf3; border-color: var(--green); color: var(--green); }
+
+    /* ── IPO 重整 ── */
+    .reorg-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1em; margin-top: .6em; }
+    .reorg-card {
+      background: #fff; border-radius: 10px; padding: .9em 1em; box-shadow: var(--shadow);
+      border-top: 4px solid var(--blue);
+    }
+    .reorg-card.gold-top { border-top-color: var(--gold); }
+    .reorg-card.green-top { border-top-color: var(--green); }
+    .reorg-card h3 { font-size: .78em; margin-bottom: .4em; }
+    .reorg-card p, .reorg-card li { font-size: .68em; }
+    .pe-table { width: 100%; border-collapse: collapse; font-size: .7em; margin-top: .4em; }
+    .pe-table th { background: var(--navy); color: #fff; padding: .4em .7em; }
+    .pe-table td { padding: .4em .7em; border: 1px solid #dde6f0; }
+    .pe-table tr:nth-child(even) { background: var(--light); }
+    .chain-row { display: flex; align-items: center; gap: .3em; flex-wrap: wrap; margin-top: .4em; }
+    .chain-item { background: var(--light); border: 1.5px solid var(--sky); border-radius: 6px; padding: .3em .7em; font-size: .68em; font-weight: 700; color: var(--navy); }
+    .chain-arrow { color: var(--sky); font-size: .8em; font-weight: 900; }
+
     /* ── 導覽列 ── */
     #nav {
       position: fixed; bottom: 18px; left: 50%; transform: translateX(-50%);
@@ -478,8 +519,255 @@
     </div>
   </section>
 
-  <!-- ⑧  結論 & Q&A -->
+  <!-- ⑧  創櫃板申請流程（取代原第8頁） -->
   <section class="page" data-page="8">
+    <div class="section-label">GISA Application Flow · TPEx</div>
+    <h2>創櫃板申請流程詳解</h2>
+    <img src="https://www.tpex.org.tw/rsrc/storage/zh-tw/gisa/aplply/image009.png"
+         alt="創櫃板申請流程圖" class="case-photo" style="max-height:160px; object-fit:contain; background:#f5f8fd; padding:.5em;">
+    <div class="two-col" style="gap:1.2em; margin-top:.6em;">
+      <div class="proc-flow">
+        <div class="proc-row">
+          <div class="proc-num">1</div>
+          <div class="proc-body">
+            <h3>公司申請創櫃板輔導</h3>
+            <p>依我國公司法設立之<strong>股份有限公司或有限公司</strong>均可申請，<strong>無設立年限限制</strong>，需具創新創意潛力、願接受聯合輔導。</p>
+          </div>
+        </div>
+        <div class="proc-row">
+          <div class="proc-num">2</div>
+          <div class="proc-body">
+            <h3>推薦單位評估</h3>
+            <p>需取得推薦單位（中央主管機關、地方政府、工研院等）出具之「<strong>公司具創新創意意見書</strong>」。<br>
+            免除評估條件：營收 ≥ 5,000 萬元、獲政府創新補助、或於科學園區成立。</p>
+          </div>
+        </div>
+        <div class="proc-row">
+          <div class="proc-num">3</div>
+          <div class="proc-body">
+            <h3>TPEx 統籌輔導</h3>
+            <p>通過評估且無違反誠信原則情事者，由<strong>櫃買中心進行統籌輔導</strong>，協助建立內控與會計制度。</p>
+          </div>
+        </div>
+        <div class="proc-row">
+          <div class="proc-num">4</div>
+          <div class="proc-body">
+            <h3>輔導成效評估</h3>
+            <p>評估經營團隊素質、<strong>董事會運作</strong>、內部控制及<strong>會計制度是否健全</strong>。</p>
+          </div>
+        </div>
+      </div>
+      <div class="proc-flow">
+        <div class="proc-row">
+          <div class="proc-num">5</div>
+          <div class="proc-body">
+            <h3>登錄前籌資（選擇性）</h3>
+            <p>若有現金增資計畫，需確保計畫具<strong>合理性及可行性</strong>，並向 TPEx 申報。</p>
+          </div>
+        </div>
+        <div class="proc-row">
+          <div class="proc-num">6</div>
+          <div class="proc-body">
+            <h3>登錄創櫃板</h3>
+            <p>須完成公司設立登記（<strong>股份有限公司</strong>）、健全內控與會計制度、最近年度財務報告<strong>經會計師查核簽證</strong>。</p>
+          </div>
+        </div>
+        <div class="proc-row">
+          <div class="proc-num">7</div>
+          <div class="proc-body">
+            <h3>登錄後持續輔導</h3>
+            <p>年度委任<strong>會計師查核</strong>、公告基本資訊、依規定進行<strong>資訊揭露</strong>，持續累積轉板條件。</p>
+          </div>
+        </div>
+        <div class="card accent" style="margin-top:.4em;">
+          <p style="font-size:.68em;">✅ 通過率約 <strong>90%</strong>，完成時間約 <strong>1～1.5 年</strong>，為台灣新創及中小企業進入資本市場最快速的通道。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑨  長照案例：青松健康 -->
+  <section class="page" data-page="9">
+    <div class="section-label">Case Study · TWSE Listed</div>
+    <h2>長照產業上市案例：青松健康（6931）</h2>
+    <div class="two-col" style="align-items:start; gap:1.8em;">
+      <div>
+        <img src="https://www.twse.com.tw/staticFiles/publish/article/8a8216d6942a222b01946373c68100fe.jpg"
+             alt="青松健康" class="case-photo">
+        <div class="card accent">
+          <h3>📌 基本資訊</h3>
+          <ul>
+            <li>股票代號：<strong>6931</strong>　上市日期：<strong>2025年1月</strong></li>
+            <li>台灣<strong>首家以長照服務為核心業務</strong>的上市公司</li>
+            <li>承銷商：元大證券</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <div class="stat-row">
+          <div class="stat-box grn"><div class="big">1,094</div><div class="lbl">住宿式長照<br>核准床位數</div></div>
+          <div class="stat-box grn"><div class="big">55</div><div class="lbl">社區式長照<br>機構（37家已開業）</div></div>
+        </div>
+        <div class="card" style="margin-bottom:.7em;">
+          <h3>核心競爭優勢</h3>
+          <ul>
+            <li><strong>專業經營團隊</strong>，深耕長照超過十年</li>
+            <li>據點遍及<strong>北中南地區</strong>，地理覆蓋完整</li>
+            <li>自有<strong>展店能力</strong>，可快速複製展點</li>
+            <li><strong>自主資訊團隊</strong>進行系統化管理，降低人力成本</li>
+          </ul>
+        </div>
+        <div class="card warn">
+          <h3>未來三大發展方向</h3>
+          <ul>
+            <li>拓展<strong>專案諮詢服務</strong>（B2B 長照顧問）</li>
+            <li>發展<strong>全齡友善住宅</strong>事業</li>
+            <li>布局<strong>長照及銀髮相關產業鏈</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="note-bar">資料來源：臺灣證券交易所市場動態，廖婕宇（2025/01/15）</div>
+  </section>
+
+  <!-- ⑩  長照案例：台灣居護 + 集團架構圖 -->
+  <section class="page" data-page="10">
+    <div class="section-label">Case Study · GISA Listed + Group Structure</div>
+    <h2>長照產業創櫃案例：台灣居護（THN）& 集團架構</h2>
+    <div class="two-col" style="align-items:start; gap:1.8em;">
+      <div>
+        <img src="https://lyrasoft.s3.amazonaws.com/ankecare/images/2026/01/28/fae23db00655cbf707c25b4e.jpg"
+             alt="台灣居護" class="case-photo-sm">
+        <div class="card accent" style="margin-bottom:.7em;">
+          <h3>📌 基本資訊</h3>
+          <ul>
+            <li>2023年11月登錄<strong>創櫃板（社會企業）</strong></li>
+            <li>服務近 <strong>6,000 個案家庭</strong></li>
+            <li>據點覆蓋<strong>7 縣市</strong>（新北、台北、基隆、桃園等）</li>
+            <li>員工從個位數擴增至<strong>近 600 人</strong></li>
+            <li>2024 年照服員年成長率 <strong>25%</strong>（業界平均 1.6%）</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>三大發展策略</h3>
+          <ul>
+            <li><strong>自治團隊</strong>：12人配1督導，授權分工</li>
+            <li><strong>AI資訊系統</strong>：降低行政時間達四分之三</li>
+            <li><strong>國際合作</strong>：與荷蘭 Buurtzorg（1.4萬員工）合作</li>
+          </ul>
+        </div>
+      </div>
+      <div>
+        <h3 style="margin-bottom:.8em; text-align:center;">集團架構圖</h3>
+        <div class="org-tree">
+          <div class="org-root">名稱　集團</div>
+          <div class="org-connector"></div>
+          <div class="org-children-wrap">
+            <div class="org-hline"></div>
+            <div class="org-children">
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child highlight">長照</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child">建設</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child">畜牧</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child">太陽能</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child">環保</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child highlight">健康管理</div>
+              </div>
+              <div class="org-child-col">
+                <div class="org-child-line"></div>
+                <div class="org-child highlight">保健食品</div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="note-bar" style="margin-top:.8em;">綠色標示為健康照護核心事業，具最高 IPO 整合潛力。</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑪  IPO 前集團重整 -->
+  <section class="page" data-page="11">
+    <div class="section-label">Pre-IPO · Group Restructuring</div>
+    <h2>IPO 前集團重整建議</h2>
+    <div class="reorg-grid">
+      <div class="reorg-card">
+        <h3>⚠️ 多角化集團直接申請 IPO 的風險</h3>
+        <ul>
+          <li>產業<strong>關聯性不足</strong>，審查委員難以定義核心</li>
+          <li>財務資訊<strong>複雜度高</strong>，合併報表難以閱讀</li>
+          <li><strong>關係人交易</strong>過多，易觸發審查疑慮</li>
+          <li>利潤來源<strong>不明確</strong>，投資人難以評價企業價值</li>
+        </ul>
+      </div>
+      <div class="reorg-card green-top">
+        <h3>✅ 建議整併方向：健康控股架構</h3>
+        <p style="font-size:.68em; margin-bottom:.4em;">假設情境：長照 20 億 + 健康管理 5 億 + 保健食品 8 億 = <strong>合計 33 億，毛利高</strong></p>
+        <div class="org-tree" style="scale:.88; transform-origin:top left;">
+          <div class="org-root" style="font-size:.75em; padding:.4em 1.2em;">健康控股</div>
+          <div class="org-connector" style="height:18px;"></div>
+          <div class="org-children-wrap">
+            <div class="org-hline" style="width:70%;"></div>
+            <div class="org-children" style="gap:.6em;">
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">長照</div></div>
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">健康管理</div></div>
+              <div class="org-child-col"><div class="org-child-line" style="height:14px;"></div><div class="org-child highlight" style="font-size:.65em;">保健食品</div></div>
+            </div>
+          </div>
+        </div>
+        <p style="font-size:.63em; margin-top:.5em; color:var(--muted);">建設、畜牧等產業關聯性不足，建議<strong>暫留上市體系之外</strong>。</p>
+      </div>
+      <div class="reorg-card gold-top">
+        <h3>🔗 健康產業鏈完整敘事</h3>
+        <div class="chain-row">
+          <div class="chain-item">健康管理</div><div class="chain-arrow">→</div>
+          <div class="chain-item">健康檢查</div><div class="chain-arrow">→</div>
+          <div class="chain-item">營養諮詢</div><div class="chain-arrow">→</div>
+          <div class="chain-item">保健食品</div><div class="chain-arrow">→</div>
+          <div class="chain-item">長照服務</div>
+        </div>
+        <p style="font-size:.63em; margin-top:.5em; color:var(--muted);">主軸：<strong>預防醫學 + 健康促進 + 高齡照護</strong>，目前資本市場最易接受的故事主線。</p>
+      </div>
+      <div class="reorg-card">
+        <h3>📊 承銷商最在意的指標</h3>
+        <table class="pe-table">
+          <thead><tr><th>指標</th><th>建議目標</th></tr></thead>
+          <tbody>
+            <tr><td>關係人營收比例</td><td>逐年下降，目標 <strong>&lt; 20%</strong></td></tr>
+            <tr><td>關係人進貨比例</td><td>目標 <strong>&lt; 20%</strong></td></tr>
+            <tr><td>控股持股各子公司</td><td>超過 <strong>50%，最好 ≥ 70%</strong></td></tr>
+            <tr><td>財報年數</td><td>最近 <strong>3 年</strong>查核財報 + 合併報表</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+    <div class="card warn" style="margin-top:.8em;">
+      <h3>長照產業合理本益比（P/E）參考</h3>
+      <div style="display:flex; gap:1em; flex-wrap:wrap; margin-top:.4em;">
+        <div class="stat-box" style="flex:1; min-width:120px;"><div class="big" style="font-size:1.4em;">10～15×</div><div class="lbl">傳統醫院<br>地區醫院概念股</div></div>
+        <div class="stat-box" style="flex:1; min-width:120px;"><div class="big" style="font-size:1.4em;">15～20×</div><div class="lbl">醫療服務<br>健檢 / 醫療管理</div></div>
+        <div class="stat-box gold" style="flex:1; min-width:120px;"><div class="big" style="font-size:1.4em;">20～30×</div><div class="lbl">高成長銀髮照護<br>（據點持續擴張）</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ⑫  結論 & Q&A（原第8頁） -->
+  <section class="page" data-page="12">
     <div class="section-label">Conclusion</div>
     <h2>結論與建議</h2>
     <div class="conclusion-box">
@@ -532,7 +820,7 @@
   <!-- 導覽列 -->
   <div id="nav">
     <button id="btn-prev">&#8592; 上一頁</button>
-    <span id="nav-page">1 / 8</span>
+    <span id="nav-page">1 / 12</span>
     <button id="btn-next">下一頁 &#8594;</button>
   </div>
 
